@@ -45,7 +45,7 @@ static std::deque<particle> particles;
 /*
 ** 初期化
 */
-static void init(void)
+static void init()
 {
   /* 初期設定 */
   glClearColor(0.3f, 0.3f, 1.0f, 0.0f);
@@ -62,7 +62,7 @@ static void init(void)
 /*
 ** シーンの描画
 */
-static void scene(void)
+static void scene()
 {
   /* パーティクルを生成する */
   if (particles.size() >= MAX_PARTICLES) {
@@ -75,7 +75,7 @@ static void scene(void)
   glColor3d(1.0, 1.0, 1.0);
   glBegin(GL_POINTS);
   for (std::deque<particle>::iterator ip = particles.begin();
-    ip != particles.end(); ++ip) {
+       ip != particles.end(); ++ip) {
     glVertex3dv(ip->getPosition());
     ip->update();
   }
