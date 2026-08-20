@@ -19,6 +19,9 @@
 #include <stdlib.h>
 #include <math.h>
 
+/* トラックボール処理 */
+#include "trackball.h"
+
 /*
 ** 光源
 */
@@ -79,12 +82,9 @@ static void scene(void)
   glEnd();
 }
 
-
 /****************************
 ** GLUT のコールバック関数 **
 ****************************/
-
-#include "trackball.h" /* トラックボール処理用関数の宣言 */
 
 static void display(void)
 {
