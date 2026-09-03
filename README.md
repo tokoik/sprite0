@@ -4,7 +4,7 @@
 
 このプログラムは、OpenGL におけるパーティクル描画および「Point Sprite」の基礎を学ぶための、学生向けのサンプルプログラムです。本プログラムは、以下のブログ記事の解説に沿って学習を進めるための雛形として提供されています。
 
-- [Point Sprite を使ってみる](https://tokoik.github.io/blog/%E8%B3%87%E6%96%99/2006/02/27/texture.html)
+- [Point Sprite を使ってみる](https://tokoik.github.io/blog/2006-02-27.html)
 
 このプログラムでは、`GL_POINTS` を用いて多数の点（パーティクル）を噴水のように連続して吹き上げるアニメーションを行います。マウスによる視点移動（トラックボール）に対応しています。
 
@@ -69,7 +69,7 @@
 
 ## 4. 解説
 
-このプログラムは、[Point Sprite を使ってみる](https://tokoik.github.io/blog/%E8%B3%87%E6%96%99/2006/02/27/texture.html) の雛形として用意したものです。まだテクスチャマッピングも Point Sprite も使っておらず、`GL_POINTS` で点を描いているだけなので、点は１画素の大きさで描かれます。
+このプログラムは、[Point Sprite を使ってみる](https://tokoik.github.io/blog/2006-02-27.html) の雛形として用意したものです。まだテクスチャマッピングも Point Sprite も使っておらず、`GL_POINTS` で点を描いているだけなので、点は１画素の大きさで描かれます。
 
 ### 4.1 パーティクル (particle.h, particle.cpp)
 
